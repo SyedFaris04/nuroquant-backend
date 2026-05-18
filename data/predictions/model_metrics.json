@@ -1,0 +1,38 @@
+{
+  "XGBoost_Finance Only": {
+    "model": "XGBoost",
+    "variant": "Finance Only",
+    "accuracy": 52.42,
+    "f1": 64.43,
+    "precision": 54.18,
+    "recall": 79.47,
+    "auc_roc": 50.74
+  },
+  "XGBoost_Finance + Sentiment": {
+    "model": "XGBoost",
+    "variant": "Finance + Sentiment",
+    "accuracy": 52.32,
+    "f1": 64.36,
+    "precision": 54.12,
+    "recall": 79.39,
+    "auc_roc": 50.44
+  },
+  "LSTM+Transformer_Finance Only": {
+    "model": "LSTM+Transformer",
+    "variant": "Finance Only",
+    "accuracy": 52.23,
+    "f1": 60.02,
+    "precision": 54.92,
+    "recall": 66.16,
+    "auc_roc": 52.06
+  },
+  "LSTM+Transformer_Finance + Sentiment": {
+    "model": "LSTM+Transformer",
+    "variant": "Finance + Sentiment",
+    "accuracy": 54.17,
+    "f1": 70.27,
+    "precision": 54.18,
+    "recall": 99.96,
+    "auc_roc": 51.02
+  }
+}

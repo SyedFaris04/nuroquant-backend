@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+pydantic
+pandas
+numpy
+pyarrow
+xgboost
+scikit-learn
+vaderSentiment
+gdeltdoc
+python-multipart
